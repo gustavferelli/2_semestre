@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "cliente_id": 1,
+        "produto": "Morango",
+        "quantidade": 2,
+        "preco": 29.9
+    },
+    {
+        "id": 2,
+        "cliente_id": 3,
+        "produto": "Melancia",
+        "quantidade": 5,
+        "preco": 15
+    },
+    {
+        "id": 3,
+        "cliente_id": 2,
+        "produto": "Pera",
+        "quantidade": 8,
+        "preco": 52.4
+    }
+]

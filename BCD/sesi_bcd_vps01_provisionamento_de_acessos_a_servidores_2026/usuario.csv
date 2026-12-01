@@ -1,0 +1,4 @@
+id,nome,email,cargo,departamento,status
+1,Davi cruz,davi.cruz@email.com,Administradora,Infraestrutura,Ativo
+2,Nicolas reis,nicolas.reis@email.com,Analista,TI,Ativo
+3,Maycon lima,maycon.lima@email.com,Desenvolvedora,TI,Ativo

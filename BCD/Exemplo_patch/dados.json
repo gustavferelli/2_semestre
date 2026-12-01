@@ -1,0 +1,21 @@
+[
+    {
+        "id":1,
+        "nome":"Fulano da silva",
+        "telefone":"(22) 2222-2222",
+        "email":"fulano@emil.com"
+    },
+    {
+        "id":2,
+        "nome":"beltrano fereli",
+        "telefone":"(22) 2222-2222",
+        "email":"beltrano.ferelli@emil.com"
+    },
+    {
+        "id":3,
+        "nome":"pablo vitar",
+        "telefone":"(22) 2222-2222",
+        "email":"pablovitar@emil.com"
+    }
+    
+]

@@ -1,0 +1,27 @@
+{
+  "name": "situa-o03-backend",
+  "version": "1.0.0",
+  "description": "Projeto desenvolvido para o SESI com o objetivo de registrar usuários e monitorar o consumo de energia elétrica de equipamentos e locais, identificando possíveis desperdícios.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gustavferelli/git"
+  },
+  "keywords": [],
+  "author": "gustavferelli",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gustavferelli/sesi_pbe1_node_mariadb_consumo_2026/issues"
+  },
+  "homepage": "https://github.com/gustavferelli/sesi_pbe1_node_mariadb_consumo_2026#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mysql2": "^3.24.6"
+  }
+}
